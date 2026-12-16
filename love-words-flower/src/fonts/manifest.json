@@ -1,0 +1,254 @@
+[
+ {
+  "family": "lw-latin-0",
+  "key": "latin",
+  "file": "lw-latin-0.woff2",
+  "bytes": 4848,
+  "src": "cormorant-garamond-cyrillic-600-normal.woff2"
+ },
+ {
+  "family": "lw-latin-1",
+  "key": "latin",
+  "file": "lw-latin-1.woff2",
+  "bytes": 1188,
+  "src": "cormorant-garamond-cyrillic-ext-600-normal.woff2"
+ },
+ {
+  "family": "lw-latin-2",
+  "key": "latin",
+  "file": "lw-latin-2.woff2",
+  "bytes": 8180,
+  "src": "cormorant-garamond-latin-600-normal.woff2"
+ },
+ {
+  "family": "lw-latin-3",
+  "key": "latin",
+  "file": "lw-latin-3.woff2",
+  "bytes": 1884,
+  "src": "cormorant-garamond-latin-ext-600-normal.woff2"
+ },
+ {
+  "family": "lw-latin-4",
+  "key": "latin",
+  "file": "lw-latin-4.woff2",
+  "bytes": 1200,
+  "src": "cormorant-garamond-vietnamese-600-normal.woff2"
+ },
+ {
+  "family": "lw-devanagari-0",
+  "key": "devanagari",
+  "file": "lw-devanagari-0.woff2",
+  "bytes": 16616,
+  "src": "noto-serif-devanagari-devanagari-600-normal.woff2"
+ },
+ {
+  "family": "lw-bengali-0",
+  "key": "bengali",
+  "file": "lw-bengali-0.woff2",
+  "bytes": 3032,
+  "src": "noto-serif-bengali-bengali-600-normal.woff2"
+ },
+ {
+  "family": "lw-jp-0",
+  "key": "jp",
+  "file": "lw-jp-0.woff2",
+  "bytes": 1296,
+  "src": "noto-serif-jp-114-600-normal.woff2"
+ },
+ {
+  "family": "lw-jp-1",
+  "key": "jp",
+  "file": "lw-jp-1.woff2",
+  "bytes": 1784,
+  "src": "noto-serif-jp-119-600-normal.woff2"
+ },
+ {
+  "family": "lw-kr-0",
+  "key": "kr",
+  "file": "lw-kr-0.woff2",
+  "bytes": 1264,
+  "src": "noto-serif-kr-116-600-normal.woff2"
+ },
+ {
+  "family": "lw-kr-1",
+  "key": "kr",
+  "file": "lw-kr-1.woff2",
+  "bytes": 1700,
+  "src": "noto-serif-kr-118-600-normal.woff2"
+ },
+ {
+  "family": "lw-kr-2",
+  "key": "kr",
+  "file": "lw-kr-2.woff2",
+  "bytes": 1232,
+  "src": "noto-serif-kr-119-600-normal.woff2"
+ },
+ {
+  "family": "lw-sc-0",
+  "key": "sc",
+  "file": "lw-sc-0.woff2",
+  "bytes": 1136,
+  "src": "noto-serif-sc-117-600-normal.woff2"
+ },
+ {
+  "family": "lw-sc-1",
+  "key": "sc",
+  "file": "lw-sc-1.woff2",
+  "bytes": 1340,
+  "src": "noto-serif-sc-118-600-normal.woff2"
+ },
+ {
+  "family": "lw-arabic-0",
+  "key": "arabic",
+  "file": "lw-arabic-0.woff2",
+  "bytes": 6088,
+  "src": "noto-naskh-arabic-arabic-600-normal.woff2"
+ },
+ {
+  "family": "lw-thai-0",
+  "key": "thai",
+  "file": "lw-thai-0.woff2",
+  "bytes": 1776,
+  "src": "noto-serif-thai-thai-600-normal.woff2"
+ },
+ {
+  "family": "lw-greek-0",
+  "key": "greek",
+  "file": "lw-greek-0.woff2",
+  "bytes": 1400,
+  "src": "noto-serif-greek-600-normal.woff2"
+ },
+ {
+  "family": "lw-greek-1",
+  "key": "greek",
+  "file": "lw-greek-1.woff2",
+  "bytes": 760,
+  "src": "noto-serif-latin-600-normal.woff2"
+ },
+ {
+  "family": "lw-tc-0",
+  "key": "tc",
+  "file": "lw-tc-0.woff2",
+  "bytes": 1528,
+  "src": "noto-serif-tc-122-600-normal.woff2"
+ },
+ {
+  "family": "lw-tc-1",
+  "key": "tc",
+  "file": "lw-tc-1.woff2",
+  "bytes": 1088,
+  "src": "noto-serif-tc-123-600-normal.woff2"
+ },
+ {
+  "family": "lw-tamil-0",
+  "key": "tamil",
+  "file": "lw-tamil-0.woff2",
+  "bytes": 2452,
+  "src": "noto-serif-tamil-tamil-600-normal.woff2"
+ },
+ {
+  "family": "lw-telugu-0",
+  "key": "telugu",
+  "file": "lw-telugu-0.woff2",
+  "bytes": 5872,
+  "src": "noto-serif-telugu-telugu-600-normal.woff2"
+ },
+ {
+  "family": "lw-gujarati-0",
+  "key": "gujarati",
+  "file": "lw-gujarati-0.woff2",
+  "bytes": 5376,
+  "src": "noto-serif-gujarati-gujarati-600-normal.woff2"
+ },
+ {
+  "family": "lw-kannada-0",
+  "key": "kannada",
+  "file": "lw-kannada-0.woff2",
+  "bytes": 4356,
+  "src": "noto-serif-kannada-kannada-600-normal.woff2"
+ },
+ {
+  "family": "lw-malayalam-0",
+  "key": "malayalam",
+  "file": "lw-malayalam-0.woff2",
+  "bytes": 3104,
+  "src": "noto-serif-malayalam-malayalam-600-normal.woff2"
+ },
+ {
+  "family": "lw-gurmukhi-0",
+  "key": "gurmukhi",
+  "file": "lw-gurmukhi-0.woff2",
+  "bytes": 2372,
+  "src": "noto-serif-gurmukhi-gurmukhi-600-normal.woff2"
+ },
+ {
+  "family": "lw-oriya-0",
+  "key": "oriya",
+  "file": "lw-oriya-0.woff2",
+  "bytes": 2104,
+  "src": "noto-serif-oriya-oriya-600-normal.woff2"
+ },
+ {
+  "family": "lw-urdu-0",
+  "key": "urdu",
+  "file": "lw-urdu-0.woff2",
+  "bytes": 51904,
+  "src": "noto-nastaliq-urdu-arabic-600-normal.woff2"
+ },
+ {
+  "family": "lw-hebrew-0",
+  "key": "hebrew",
+  "file": "lw-hebrew-0.woff2",
+  "bytes": 1744,
+  "src": "noto-serif-hebrew-hebrew-600-normal.woff2"
+ },
+ {
+  "family": "lw-sinhala-0",
+  "key": "sinhala",
+  "file": "lw-sinhala-0.woff2",
+  "bytes": 2632,
+  "src": "noto-serif-sinhala-sinhala-600-normal.woff2"
+ },
+ {
+  "family": "lw-khmer-0",
+  "key": "khmer",
+  "file": "lw-khmer-0.woff2",
+  "bytes": 4676,
+  "src": "noto-serif-khmer-khmer-600-normal.woff2"
+ },
+ {
+  "family": "lw-armenian-0",
+  "key": "armenian",
+  "file": "lw-armenian-0.woff2",
+  "bytes": 1680,
+  "src": "noto-serif-armenian-armenian-600-normal.woff2"
+ },
+ {
+  "family": "lw-georgian-0",
+  "key": "georgian",
+  "file": "lw-georgian-0.woff2",
+  "bytes": 1668,
+  "src": "noto-serif-georgian-georgian-600-normal.woff2"
+ },
+ {
+  "family": "lw-ethiopic-0",
+  "key": "ethiopic",
+  "file": "lw-ethiopic-0.woff2",
+  "bytes": 1560,
+  "src": "noto-serif-ethiopic-ethiopic-600-normal.woff2"
+ },
+ {
+  "family": "lw-lao-0",
+  "key": "lao",
+  "file": "lw-lao-0.woff2",
+  "bytes": 2348,
+  "src": "noto-serif-lao-lao-600-normal.woff2"
+ },
+ {
+  "family": "lw-myanmar-0",
+  "key": "myanmar",
+  "file": "lw-myanmar-0.woff2",
+  "bytes": 3452,
+  "src": "noto-serif-myanmar-myanmar-600-normal.woff2"
+ }
+]
