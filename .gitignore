@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-single/
+__pycache__/
+.env
+.env.*
+.DS_Store
+Thumbs.db
+*.mp4
+
+stills/
+!krishna-beats/src/kling.mp4
