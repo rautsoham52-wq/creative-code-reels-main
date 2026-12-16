@@ -1,0 +1,9 @@
+{
+  "name": "love-heart-td",
+  "version": "1.0.0",
+  "description": "4,000 birds turn into a 3D heart of 'I love you' in 117 languages, TouchDesigner style (three.js).",
+  "scripts": {
+    "start": "npx --yes serve -l 5173 .",
+    "render": "python render.py"
+  }
+}
